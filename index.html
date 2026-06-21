@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#580000" />
+  <title>Grande Prêmio dos Animais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main id="app" class="app" aria-live="polite">
+    <header class="scoreboard">
+      <h1>🐾 GRANDE PRÊMIO DOS ANIMAIS 🐾</h1>
+      <p id="subtitle" class="subtitle">Corrida grátis com 25 animais, só aqui na <span class="subtitle-highlight">Edmundo</span></p>
+      <p class="scoreboard-prize">PRÊMIO DE R$ 300</p>
+    </header>
+
+    <section id="track" class="track" aria-label="Pista da corrida">
+      <div class="start-line" aria-hidden="true"></div>
+      <div class="finish-line" aria-hidden="true"></div>
+      <div id="lanes" class="lanes"></div>
+    </section>
+
+    <footer class="controls">
+      <button id="startButton" class="action-button" type="button">
+        <span aria-hidden="true">▶</span> INICIAR CORRIDA
+      </button>
+    </footer>
+
+    <div id="countdown" class="countdown" hidden aria-live="assertive">3</div>
+
+    <section id="winnerScreen" class="winner-screen" hidden aria-label="Resultado da corrida">
+      <div id="confetti" class="confetti" aria-hidden="true"></div>
+      <p class="champion-title">🎉 CAMPEÃO! 🎉</p>
+      <img id="winnerImage" class="winner-image" alt="" />
+      <h2 id="winnerName">ANIMAL 01</h2>
+      <p id="prizeValue" class="prize">PRÊMIO: R$ 300,00</p>
+      <button id="newRaceButton" class="new-race-button" type="button">TOQUE PARA NOVA CORRIDA</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
