@@ -129,12 +129,6 @@ function createLanes() {
   });
 }
 
-const FIXED_PRIZE = "300,00";
-
-function getPrize() {
-  return FIXED_PRIZE;
-}
-
 function sleep(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds));
 }
@@ -263,7 +257,7 @@ function showWinner(winnerIndex) {
   winnerImage.alt = `Animal vencedor: ${winner.name}`;
   winnerImage.style.setProperty("--direction", winner.flip ? "-1" : "1");
   winnerName.textContent = winner.name;
-  prizeValue.textContent = `PRÊMIO: R$ ${getPrize()}`;
+  prizeValue.textContent = "VENCEDOR";
   createConfetti();
   winnerScreen.hidden = false;
   newRaceButton.focus({ preventScroll: true });
